@@ -1,0 +1,17 @@
+Lab Ontology - Ontology Library
+https://labontology.org
+
+Copyright (c) 2026 Lab Ontology contributors
+
+Licensing of this repository:
+- Source code, scripts, and tooling: Apache License 2.0 (see LICENSE)
+- Ontology configurations, reference data, documentation, and diagrams:
+  Creative Commons Attribution 4.0 International (see LICENSE-DATA)
+
+Lab Data Manager (the desktop application that consumes these configurations)
+is distributed separately at https://labontology.org, free to download and use.
+It bundles third-party components under their own licenses, including
+Webix (commercial license held by SoftCreator), React, and Monaco Editor.
+
+Lab Ontology is an independent project and is not affiliated with, sponsored,
+or endorsed by Sandia National Laboratories or the University of Florida.
